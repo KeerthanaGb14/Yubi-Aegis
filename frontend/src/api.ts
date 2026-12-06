@@ -1,0 +1,5 @@
+export const API = '';
+export async function get<T>(path:string):Promise<T>{const r=await fetch(`${API}${path}`);if(!r.ok)throw new Error(`${r.status} ${r.statusText}`);return r.json();}
+export async function post<T>(path:string,body:unknown):Promise<T>{const r=await fetch(`${API}${path}`,{method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':crypto.randomUUID()},body:JSON.stringify(body)});if(!r.ok)throw new Error(await r.text());return r.json();}
+export type Dashboard={status:string;clients:number;trades:number;invariant_checks:number;compliance_breaches:number|null;unsuitable_executed_trades:number|null;runtime_seconds?:number;metrics?:{aggregate_nav:number;average_return_pct:number;max_drawdown_pct:number;average_volatility_pct:number};latest_simulation?:{simulation_id:string;horizon_days:number;stress:boolean}|null};
+export type Client={client_id:string;name:string;risk_profile:string;nav:number;cash:number;equity_pct:number;equity_cap_pct:number;total_return_pct:number;max_drawdown_pct:number;annualized_volatility_pct:number;sharpe_ratio:number|null};

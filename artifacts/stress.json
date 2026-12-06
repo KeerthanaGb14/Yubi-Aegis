@@ -1,0 +1,1087 @@
+{
+  "seed": 20261205,
+  "status": "COMPLETED_VERIFIED",
+  "stress": true,
+  "runtime_seconds": 5.547349668999914,
+  "num_clients": 50,
+  "horizon_days": 504,
+  "prices": {
+    "EQUITY": "45.6828",
+    "DEBT": "94.1150",
+    "GOLD": "114.2512"
+  },
+  "metrics": {
+    "aggregate_nav": 8100940.41,
+    "average_return_pct": -23.871295843278943,
+    "max_drawdown_pct": 39.83112211345737,
+    "average_volatility_pct": 8.083620598028084
+  },
+  "invariant_status": "PASSED",
+  "invariant_checks": 25200,
+  "compliance_breaches": 0,
+  "unsuitable_executed_trades": 0,
+  "trade_count": 4774,
+  "rejected_count": 5336,
+  "clients": [
+    {
+      "client_id": "YB-0001",
+      "name": "Sample Client 01",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 84337.66,
+      "cash": 4566.16,
+      "holdings": {
+        "EQUITY": 332.33792,
+        "DEBT": 686.281414,
+        "GOLD": 0.0
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00159825607682,
+      "profile_hash": "3882037bbc3252b4722ffb83e26de41a31c06c531bef9b8dfaaf51d319f31b78",
+      "initial_capital": 100000.0,
+      "restricted_assets": [
+        "GOLD"
+      ],
+      "total_return_pct": -15.66234,
+      "annualized_volatility_pct": 4.875189892261964,
+      "sharpe_ratio": -1.7220632953358166,
+      "max_drawdown_pct": 16.343569140765368
+    },
+    {
+      "client_id": "YB-0002",
+      "name": "Sample Client 02",
+      "risk_profile": "MODERATE",
+      "nav": 95039.38,
+      "cash": 4973.35,
+      "holdings": {
+        "EQUITY": 794.94382,
+        "DEBT": 430.070994,
+        "GOLD": 116.188185
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.2107496285182,
+      "profile_hash": "bc2296417938da0724abcf21a2849140dfb0e2da452bcfdbf14eb0c153045a7c",
+      "initial_capital": 125000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968496,
+      "annualized_volatility_pct": 8.018675366773778,
+      "sharpe_ratio": -1.6675345636498773,
+      "max_drawdown_pct": 27.177079162413502
+    },
+    {
+      "client_id": "YB-0003",
+      "name": "Sample Client 03",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 97032.38,
+      "cash": 5254.3,
+      "holdings": {
+        "EQUITY": 1232.031161,
+        "DEBT": 284.508528,
+        "GOLD": 76.31365
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00397055264521,
+      "profile_hash": "0212a1e4275e2babb5ca82d98e5e44f64aeb353617c70378713eaf6b0c08ce56",
+      "initial_capital": 150000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311746666666664,
+      "annualized_volatility_pct": 12.159111376500144,
+      "sharpe_ratio": -1.7283767216196353,
+      "max_drawdown_pct": 39.08680945766173
+    },
+    {
+      "client_id": "YB-0004",
+      "name": "Sample Client 04",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 153456.62,
+      "cash": 8334.66,
+      "holdings": {
+        "EQUITY": 604.767514,
+        "DEBT": 934.034622,
+        "GOLD": 258.971626
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.003441877293533,
+      "profile_hash": "8008fce2d405be810b1503700e2031bd181f99fd413bb6ce50f06548bcd5069c",
+      "initial_capital": 175000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310502857142858,
+      "annualized_volatility_pct": 4.1478200382251105,
+      "sharpe_ratio": -1.56249050585956,
+      "max_drawdown_pct": 14.730120563840675
+    },
+    {
+      "client_id": "YB-0005",
+      "name": "Sample Client 05",
+      "risk_profile": "MODERATE",
+      "nav": 152063.03,
+      "cash": 7957.36,
+      "holdings": {
+        "EQUITY": 1271.910263,
+        "DEBT": 688.113673,
+        "GOLD": 185.901139
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.210748636651786,
+      "profile_hash": "e8609dd732656ae99372adcd14aa0de14a8a5e80b4bb56c3cd232b3690cc6ce5",
+      "initial_capital": 200000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968485,
+      "annualized_volatility_pct": 8.018675513847075,
+      "sharpe_ratio": -1.6675336292492258,
+      "max_drawdown_pct": 27.177083641848313
+    },
+    {
+      "client_id": "YB-0006",
+      "name": "Sample Client 06",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 145548.74,
+      "cash": 7881.48,
+      "holdings": {
+        "EQUITY": 1848.048771,
+        "DEBT": 426.763234,
+        "GOLD": 114.470572
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.0039665034811,
+      "profile_hash": "c4564024c65a4a4215c8ca8d1c6fde426364a671884aada2d490537c737a8d97",
+      "initial_capital": 225000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31167111111111,
+      "annualized_volatility_pct": 12.159114829554419,
+      "sharpe_ratio": -1.7283713989675213,
+      "max_drawdown_pct": 39.08677176364347
+    },
+    {
+      "client_id": "YB-0007",
+      "name": "Sample Client 07",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 219223.72,
+      "cash": 11906.67,
+      "holdings": {
+        "EQUITY": 863.953467,
+        "DEBT": 1334.33493,
+        "GOLD": 369.959408
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344116150734,
+      "profile_hash": "63edd62f0ece8748c8db5cfee94443a8f0553cfa7658b8d7c95e38c8e9231e15",
+      "initial_capital": 250000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310512,
+      "annualized_volatility_pct": 4.147816352909014,
+      "sharpe_ratio": -1.5624931881613895,
+      "max_drawdown_pct": 14.730138301418473
+    },
+    {
+      "client_id": "YB-0008",
+      "name": "Sample Client 08",
+      "risk_profile": "MODERATE",
+      "nav": 209086.78,
+      "cash": 10941.39,
+      "holdings": {
+        "EQUITY": 1748.877462,
+        "DEBT": 946.156761,
+        "GOLD": 255.614205
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074642837467,
+      "profile_hash": "d571be1cf86e97c5f19a4560f09bfd3d732a5af80165d11df2482aa604510364",
+      "initial_capital": 275000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968443636363638,
+      "annualized_volatility_pct": 8.018679659537385,
+      "sharpe_ratio": -1.6675293349133935,
+      "max_drawdown_pct": 27.177036453513175
+    },
+    {
+      "client_id": "YB-0009",
+      "name": "Sample Client 09",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 194064.83,
+      "cash": 10508.63,
+      "holdings": {
+        "EQUITY": 2464.062957,
+        "DEBT": 569.017174,
+        "GOLD": 152.627341
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396457824924,
+      "profile_hash": "5c2580de732d11aee8e713b59c835e42960c6ab84622ec0f5a7c5e96f8f1f007",
+      "initial_capital": 300000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31172333333333,
+      "annualized_volatility_pct": 12.159117296994351,
+      "sharpe_ratio": -1.7283743391814919,
+      "max_drawdown_pct": 39.08681214768272
+    },
+    {
+      "client_id": "YB-0010",
+      "name": "Sample Client 10",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 284990.84,
+      "cash": 15478.64,
+      "holdings": {
+        "EQUITY": 1123.139618,
+        "DEBT": 1734.635665,
+        "GOLD": 480.947275
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.003442686498417,
+      "profile_hash": "509104ecdd080fc8c890b843fa42df66b5f5a7ba44889b92784d42d29fa3f9e2",
+      "initial_capital": 325000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310510769230769,
+      "annualized_volatility_pct": 4.147817181437952,
+      "sharpe_ratio": -1.5624926984072498,
+      "max_drawdown_pct": 14.73013052514497
+    },
+    {
+      "client_id": "YB-0011",
+      "name": "Sample Client 11",
+      "risk_profile": "MODERATE",
+      "nav": 76031.5,
+      "cash": 3978.68,
+      "holdings": {
+        "EQUITY": 635.955005,
+        "DEBT": 344.056768,
+        "GOLD": 92.950575
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.210748574490836,
+      "profile_hash": "6a2f24f7d17d0d8244724916005e7cfede9da8c33ad4775ed14794ef33035c17",
+      "initial_capital": 100000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.9685,
+      "annualized_volatility_pct": 8.018681066286053,
+      "sharpe_ratio": -1.6675336454384562,
+      "max_drawdown_pct": 27.177080076842813
+    },
+    {
+      "client_id": "YB-0012",
+      "name": "Sample Client 12",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 79155.94,
+      "cash": 4611.35,
+      "holdings": {
+        "EQUITY": 1004.999632,
+        "DEBT": 304.238398,
+        "GOLD": 0.0
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.000950009221796,
+      "profile_hash": "1a06f51e09eae9b5874bac730d2c58c3af3a7d1daf587b48ff5d05b5af06bdb9",
+      "initial_capital": 125000.0,
+      "restricted_assets": [
+        "GOLD"
+      ],
+      "total_return_pct": -36.675248,
+      "annualized_volatility_pct": 12.54937192140892,
+      "sharpe_ratio": -1.7553543909139055,
+      "max_drawdown_pct": 39.83108824846094
+    },
+    {
+      "client_id": "YB-0013",
+      "name": "Sample Client 13",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 131534.2,
+      "cash": 7143.99,
+      "holdings": {
+        "EQUITY": 518.371986,
+        "DEBT": 800.60086,
+        "GOLD": 221.975614
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344226979812,
+      "profile_hash": "5645c5cbf83c4759a8c9bf463e350ef4b0822b24e1b1f1f22976b4aa781e6e4a",
+      "initial_capital": 150000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310533333333334,
+      "annualized_volatility_pct": 4.147823766534144,
+      "sharpe_ratio": -1.5624932523336525,
+      "max_drawdown_pct": 14.73015812765133
+    },
+    {
+      "client_id": "YB-0014",
+      "name": "Sample Client 14",
+      "risk_profile": "MODERATE",
+      "nav": 133055.24,
+      "cash": 6962.7,
+      "holdings": {
+        "EQUITY": 1112.92212,
+        "DEBT": 602.09981,
+        "GOLD": 162.663616
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074511874617,
+      "profile_hash": "e4a6b0bff744a4a0e61be4c63317779849fdb0412587d47c5d48fc3565aa83b4",
+      "initial_capital": 175000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968434285714284,
+      "annualized_volatility_pct": 8.01867825911665,
+      "sharpe_ratio": -1.6675288729037652,
+      "max_drawdown_pct": 27.177025269278836
+    },
+    {
+      "client_id": "YB-0015",
+      "name": "Sample Client 15",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 129376.67,
+      "cash": 7005.76,
+      "holdings": {
+        "EQUITY": 1642.71016,
+        "DEBT": 379.345136,
+        "GOLD": 101.751631
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.003966014311544,
+      "profile_hash": "118a86136a43140f4a631184a06cb58fd13b1f72c8e272b78de5cbb9d3edddd2",
+      "initial_capital": 200000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311665,
+      "annualized_volatility_pct": 12.159111037036338,
+      "sharpe_ratio": -1.7283715882666442,
+      "max_drawdown_pct": 39.086774197827374
+    },
+    {
+      "client_id": "YB-0016",
+      "name": "Sample Client 16",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 197301.3,
+      "cash": 10715.97,
+      "holdings": {
+        "EQUITY": 777.557979,
+        "DEBT": 1200.90129,
+        "GOLD": 332.963464
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344226979812,
+      "profile_hash": "f82af096bd708745f458846de9c6f1b75a6f8b7bad841ca5f4c73ac17b19225b",
+      "initial_capital": 225000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310533333333334,
+      "annualized_volatility_pct": 4.147817931077697,
+      "sharpe_ratio": -1.5624955097614266,
+      "max_drawdown_pct": 14.73014657751577
+    },
+    {
+      "client_id": "YB-0017",
+      "name": "Sample Client 17",
+      "risk_profile": "MODERATE",
+      "nav": 190078.84,
+      "cash": 9946.7,
+      "holdings": {
+        "EQUITY": 1589.888312,
+        "DEBT": 860.142353,
+        "GOLD": 232.37652
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074969703813,
+      "profile_hash": "954a909640452c204cd09941ee742299325905787f6f21dbeeff14c5eda20c12",
+      "initial_capital": 250000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968464,
+      "annualized_volatility_pct": 8.018678106375177,
+      "sharpe_ratio": -1.6675313430257517,
+      "max_drawdown_pct": 27.177056046533824
+    },
+    {
+      "client_id": "YB-0018",
+      "name": "Sample Client 18",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 177892.74,
+      "cash": 9632.92,
+      "holdings": {
+        "EQUITY": 2258.723965,
+        "DEBT": 521.598929,
+        "GOLD": 139.908351
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396078462899,
+      "profile_hash": "adfe551794fb9d5d50967b49efe75efbd167a272614727a7e3d7b9881f3f2072",
+      "initial_capital": 275000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31173090909091,
+      "annualized_volatility_pct": 12.159110292458264,
+      "sharpe_ratio": -1.728375888716607,
+      "max_drawdown_pct": 39.086820199953195
+    },
+    {
+      "client_id": "YB-0019",
+      "name": "Sample Client 19",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 263068.57,
+      "cash": 14287.99,
+      "holdings": {
+        "EQUITY": 1036.744681,
+        "DEBT": 1601.202759,
+        "GOLD": 443.951449
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344294766448,
+      "profile_hash": "53297aa52a593f0f0a8b386dae2d0b541f2ef480277f4915f9be4205cb41a190",
+      "initial_capital": 300000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310476666666666,
+      "annualized_volatility_pct": 4.147816018741924,
+      "sharpe_ratio": -1.5624884613287804,
+      "max_drawdown_pct": 14.730103361815438
+    },
+    {
+      "client_id": "YB-0020",
+      "name": "Sample Client 20",
+      "risk_profile": "MODERATE",
+      "nav": 247102.38,
+      "cash": 12930.72,
+      "holdings": {
+        "EQUITY": 2066.853664,
+        "DEBT": 1118.184441,
+        "GOLD": 302.0893
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074591097795,
+      "profile_hash": "d6b2b9590bcec8690bf4623701cb05250309a2464bd1a4e4660470c77b662f8b",
+      "initial_capital": 325000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968498461538463,
+      "annualized_volatility_pct": 8.018676163123347,
+      "sharpe_ratio": -1.6675345900964065,
+      "max_drawdown_pct": 27.177095344432185
+    },
+    {
+      "client_id": "YB-0021",
+      "name": "Sample Client 21",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 64688.27,
+      "cash": 3502.88,
+      "holdings": {
+        "EQUITY": 821.354192,
+        "DEBT": 189.672391,
+        "GOLD": 50.875775
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.003961587313434,
+      "profile_hash": "b99ea081fbda629db9c51d90d3321fb87306bdaa173aea22d1de316ba609b299",
+      "initial_capital": 100000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31173,
+      "annualized_volatility_pct": 12.159117421313987,
+      "sharpe_ratio": -1.7283747428371043,
+      "max_drawdown_pct": 39.08681808889326
+    },
+    {
+      "client_id": "YB-0022",
+      "name": "Sample Client 22",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 109611.81,
+      "cash": 5953.3,
+      "holdings": {
+        "EQUITY": 431.976576,
+        "DEBT": 667.167342,
+        "GOLD": 184.979738
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.003442809760006,
+      "profile_hash": "f5f1ed67f66bba182e1460148f790e511fe368840f3989175ea597b8944d844e",
+      "initial_capital": 125000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310552,
+      "annualized_volatility_pct": 4.147821226484691,
+      "sharpe_ratio": -1.5624967996742556,
+      "max_drawdown_pct": 14.73015896949955
+    },
+    {
+      "client_id": "YB-0023",
+      "name": "Sample Client 23",
+      "risk_profile": "MODERATE",
+      "nav": 110441.56,
+      "cash": 6450.01,
+      "holdings": {
+        "EQUITY": 918.724083,
+        "DEBT": 658.998663,
+        "GOLD": 0.0
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.001897599845925,
+      "profile_hash": "65fa9d22e3b2bc4aced3d25d4bdf1455f4fc40abfe83455989da6e209f74ffd2",
+      "initial_capital": 150000.0,
+      "restricted_assets": [
+        "GOLD"
+      ],
+      "total_return_pct": -26.37229333333333,
+      "annualized_volatility_pct": 8.588192318677327,
+      "sharpe_ratio": -1.7381420983459892,
+      "max_drawdown_pct": 28.512441977930926
+    },
+    {
+      "client_id": "YB-0024",
+      "name": "Sample Client 24",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 113204.49,
+      "cash": 6130.04,
+      "holdings": {
+        "EQUITY": 1437.370153,
+        "DEBT": 331.926685,
+        "GOLD": 89.0326
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396541291639,
+      "profile_hash": "4e1521ec0ddebe9facd6c4854e3848a97743325f9f64822d5150a647670fe6fd",
+      "initial_capital": 175000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31172,
+      "annualized_volatility_pct": 12.159117474853526,
+      "sharpe_ratio": -1.7283741004670314,
+      "max_drawdown_pct": 39.08680468586192
+    },
+    {
+      "client_id": "YB-0025",
+      "name": "Sample Client 25",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 175378.98,
+      "cash": 9525.32,
+      "holdings": {
+        "EQUITY": 691.162845,
+        "DEBT": 1067.468078,
+        "GOLD": 295.967537
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344261071994,
+      "profile_hash": "28794fce10e45606a6bec8d558a4c0dfe2f000eedcdb40769e1713dc2ff8b1fb",
+      "initial_capital": 200000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.31051,
+      "annualized_volatility_pct": 4.147815436379553,
+      "sharpe_ratio": -1.5624932680446086,
+      "max_drawdown_pct": 14.730140751548943
+    },
+    {
+      "client_id": "YB-0026",
+      "name": "Sample Client 26",
+      "risk_profile": "MODERATE",
+      "nav": 171070.83,
+      "cash": 8952.03,
+      "holdings": {
+        "EQUITY": 1430.898322,
+        "DEBT": 774.127491,
+        "GOLD": 209.138711
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.210746896043936,
+      "profile_hash": "6e1a33124d4d4a6f1f2cc7a0b0b42b932d681e29e5a21c25a26373834cc40567",
+      "initial_capital": 225000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.96852,
+      "annualized_volatility_pct": 8.018674749594195,
+      "sharpe_ratio": -1.6675366651544217,
+      "max_drawdown_pct": 27.17709579224097
+    },
+    {
+      "client_id": "YB-0027",
+      "name": "Sample Client 27",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 161720.67,
+      "cash": 8757.19,
+      "holdings": {
+        "EQUITY": 2053.385607,
+        "DEBT": 474.18089,
+        "GOLD": 127.189417
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396696814303,
+      "profile_hash": "65231a8b6e95111ad4d5635903b3c0943c87e8b3c1b9197d76e2f44dc6fef472",
+      "initial_capital": 250000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311732,
+      "annualized_volatility_pct": 12.159112175818976,
+      "sharpe_ratio": -1.7283756685639617,
+      "max_drawdown_pct": 39.0868135835585
+    },
+    {
+      "client_id": "YB-0028",
+      "name": "Sample Client 28",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 241146.08,
+      "cash": 13097.32,
+      "holdings": {
+        "EQUITY": 950.348798,
+        "DEBT": 1467.768508,
+        "GOLD": 406.955335
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.003441759979843,
+      "profile_hash": "9829a08efd5274bd3e77988eb44f971686893fd7fd3dfc11adf6b3a3cf8b8aae",
+      "initial_capital": 275000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310516363636363,
+      "annualized_volatility_pct": 4.147819590399533,
+      "sharpe_ratio": -1.5624925356702624,
+      "max_drawdown_pct": 14.730140135914013
+    },
+    {
+      "client_id": "YB-0029",
+      "name": "Sample Client 29",
+      "risk_profile": "MODERATE",
+      "nav": 228094.55,
+      "cash": 11936.05,
+      "holdings": {
+        "EQUITY": 1907.865353,
+        "DEBT": 1032.170488,
+        "GOLD": 278.851727
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.2107469678817,
+      "profile_hash": "3a12e9c38e1d6b1e80de870a06b40b53479c133161b6d00c8520d02eb253b907",
+      "initial_capital": 300000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.96848333333333,
+      "annualized_volatility_pct": 8.018679261416537,
+      "sharpe_ratio": -1.6675326749076345,
+      "max_drawdown_pct": 27.177076813213105
+    },
+    {
+      "client_id": "YB-0030",
+      "name": "Sample Client 30",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 210237.08,
+      "cash": 11384.35,
+      "holdings": {
+        "EQUITY": 2669.403978,
+        "DEBT": 616.435862,
+        "GOLD": 165.346396
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.003967733084195,
+      "profile_hash": "d91584558ec5b5414e382db904fba363479c540830b49276adeed4d865adce8a",
+      "initial_capital": 325000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311667692307694,
+      "annualized_volatility_pct": 12.159114340898522,
+      "sharpe_ratio": -1.728371254522662,
+      "max_drawdown_pct": 39.08676383684358
+    },
+    {
+      "client_id": "YB-0031",
+      "name": "Sample Client 31",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 87689.55,
+      "cash": 4762.67,
+      "holdings": {
+        "EQUITY": 345.581678,
+        "DEBT": 533.734375,
+        "GOLD": 147.983844
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344360273077,
+      "profile_hash": "08ebdf2c53d948e858428b3a3298f70595a5871e453e76942ea6f55479d214b1",
+      "initial_capital": 100000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.31045,
+      "annualized_volatility_pct": 4.147817208886721,
+      "sharpe_ratio": -1.5624843357955205,
+      "max_drawdown_pct": 14.730086036618893
+    },
+    {
+      "client_id": "YB-0032",
+      "name": "Sample Client 32",
+      "risk_profile": "MODERATE",
+      "nav": 95039.38,
+      "cash": 4973.35,
+      "holdings": {
+        "EQUITY": 794.94382,
+        "DEBT": 430.070994,
+        "GOLD": 116.188185
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.2107496285182,
+      "profile_hash": "6eaadee4e42b19ae051d4fb055884b8faeafc5641ac3acf32c154babf592e00b",
+      "initial_capital": 125000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968496,
+      "annualized_volatility_pct": 8.018675366773778,
+      "sharpe_ratio": -1.6675345636498773,
+      "max_drawdown_pct": 27.177079162413502
+    },
+    {
+      "client_id": "YB-0033",
+      "name": "Sample Client 33",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 97032.38,
+      "cash": 5254.3,
+      "holdings": {
+        "EQUITY": 1232.031161,
+        "DEBT": 284.508528,
+        "GOLD": 76.31365
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00397055264521,
+      "profile_hash": "ec722861e1fb82cc2890ea9871c80920c97244bd7ce62189605bb460561f8f5b",
+      "initial_capital": 150000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311746666666664,
+      "annualized_volatility_pct": 12.159111376500144,
+      "sharpe_ratio": -1.7283767216196353,
+      "max_drawdown_pct": 39.08680945766173
+    },
+    {
+      "client_id": "YB-0034",
+      "name": "Sample Client 34",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 147590.89,
+      "cash": 7990.76,
+      "holdings": {
+        "EQUITY": 581.59134,
+        "DEBT": 1200.992537,
+        "GOLD": 0.0
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.001599466574124,
+      "profile_hash": "c9b12da5b9d73deac22c7112b51ebe8f1a1973ec6a08e17ae0ff43373aee48e5",
+      "initial_capital": 175000.0,
+      "restricted_assets": [
+        "GOLD"
+      ],
+      "total_return_pct": -15.662348571428572,
+      "annualized_volatility_pct": 4.8751912471938486,
+      "sharpe_ratio": -1.7220638454228534,
+      "max_drawdown_pct": 16.343581494494476
+    },
+    {
+      "client_id": "YB-0035",
+      "name": "Sample Client 35",
+      "risk_profile": "MODERATE",
+      "nav": 152063.03,
+      "cash": 7957.36,
+      "holdings": {
+        "EQUITY": 1271.910263,
+        "DEBT": 688.113673,
+        "GOLD": 185.901139
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.210748636651786,
+      "profile_hash": "4cea45ed368a064c2a838fe4d3de85d62a00d80611ea53d55dd189e9fe826197",
+      "initial_capital": 200000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968485,
+      "annualized_volatility_pct": 8.018675513847075,
+      "sharpe_ratio": -1.6675336292492258,
+      "max_drawdown_pct": 27.177083641848313
+    },
+    {
+      "client_id": "YB-0036",
+      "name": "Sample Client 36",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 145548.74,
+      "cash": 7881.48,
+      "holdings": {
+        "EQUITY": 1848.048771,
+        "DEBT": 426.763234,
+        "GOLD": 114.470572
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.0039665034811,
+      "profile_hash": "3c7c90230b2c22deae5ccce34ee811bd56606df9ba9f6900cc2b7588f8f43648",
+      "initial_capital": 225000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31167111111111,
+      "annualized_volatility_pct": 12.159114829554419,
+      "sharpe_ratio": -1.7283713989675213,
+      "max_drawdown_pct": 39.08677176364347
+    },
+    {
+      "client_id": "YB-0037",
+      "name": "Sample Client 37",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 219223.72,
+      "cash": 11906.67,
+      "holdings": {
+        "EQUITY": 863.953467,
+        "DEBT": 1334.33493,
+        "GOLD": 369.959408
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344116150734,
+      "profile_hash": "b7b4c6c835148abbf879b82fcf77160e5b264f83d3b09c1941cf36fbead1394c",
+      "initial_capital": 250000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310512,
+      "annualized_volatility_pct": 4.147816352909014,
+      "sharpe_ratio": -1.5624931881613895,
+      "max_drawdown_pct": 14.730138301418473
+    },
+    {
+      "client_id": "YB-0038",
+      "name": "Sample Client 38",
+      "risk_profile": "MODERATE",
+      "nav": 209086.78,
+      "cash": 10941.39,
+      "holdings": {
+        "EQUITY": 1748.877462,
+        "DEBT": 946.156761,
+        "GOLD": 255.614205
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074642837467,
+      "profile_hash": "731b9537bd7e666a579e87810c46f45d6e3a67e0a49bc988f0ea4d93b800863f",
+      "initial_capital": 275000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968443636363638,
+      "annualized_volatility_pct": 8.018679659537385,
+      "sharpe_ratio": -1.6675293349133935,
+      "max_drawdown_pct": 27.177036453513175
+    },
+    {
+      "client_id": "YB-0039",
+      "name": "Sample Client 39",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 194064.83,
+      "cash": 10508.63,
+      "holdings": {
+        "EQUITY": 2464.062957,
+        "DEBT": 569.017174,
+        "GOLD": 152.627341
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396457824924,
+      "profile_hash": "1aa200527f08bc3b956d9045a52da78ac9fc7d3a0e2acf1d49c2aab9ce2848a2",
+      "initial_capital": 300000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31172333333333,
+      "annualized_volatility_pct": 12.159117296994351,
+      "sharpe_ratio": -1.7283743391814919,
+      "max_drawdown_pct": 39.08681214768272
+    },
+    {
+      "client_id": "YB-0040",
+      "name": "Sample Client 40",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 284990.84,
+      "cash": 15478.64,
+      "holdings": {
+        "EQUITY": 1123.139618,
+        "DEBT": 1734.635665,
+        "GOLD": 480.947275
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.003442686498417,
+      "profile_hash": "5bca8e7bda0398a999c09d12724816cca9a71801761d104e8790ff97355b69b8",
+      "initial_capital": 325000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310510769230769,
+      "annualized_volatility_pct": 4.147817181437952,
+      "sharpe_ratio": -1.5624926984072498,
+      "max_drawdown_pct": 14.73013052514497
+    },
+    {
+      "client_id": "YB-0041",
+      "name": "Sample Client 41",
+      "risk_profile": "MODERATE",
+      "nav": 76031.5,
+      "cash": 3978.68,
+      "holdings": {
+        "EQUITY": 635.955005,
+        "DEBT": 344.056768,
+        "GOLD": 92.950575
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.210748574490836,
+      "profile_hash": "d60c74db2356f3dbdec9c41c3bf2f9313b3f739880e7f4f51c6a5f8d882234d0",
+      "initial_capital": 100000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.9685,
+      "annualized_volatility_pct": 8.018681066286053,
+      "sharpe_ratio": -1.6675336454384562,
+      "max_drawdown_pct": 27.177080076842813
+    },
+    {
+      "client_id": "YB-0042",
+      "name": "Sample Client 42",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 80860.32,
+      "cash": 4378.59,
+      "holdings": {
+        "EQUITY": 1026.692549,
+        "DEBT": 237.09043,
+        "GOLD": 63.594724
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.003963349956074,
+      "profile_hash": "6bb75bb480caf2e92ef5b0d44c390252218fca28de35c4084a636ce19bcd568e",
+      "initial_capital": 125000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.311744,
+      "annualized_volatility_pct": 12.159110652198057,
+      "sharpe_ratio": -1.7283766650921324,
+      "max_drawdown_pct": 39.08680017618856
+    },
+    {
+      "client_id": "YB-0043",
+      "name": "Sample Client 43",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 131534.2,
+      "cash": 7143.99,
+      "holdings": {
+        "EQUITY": 518.371986,
+        "DEBT": 800.60086,
+        "GOLD": 221.975614
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344226979812,
+      "profile_hash": "2cd0d3131b577840b7698ea31fa694157a077257211639eae1656372f3fe3f16",
+      "initial_capital": 150000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310533333333334,
+      "annualized_volatility_pct": 4.147823766534144,
+      "sharpe_ratio": -1.5624932523336525,
+      "max_drawdown_pct": 14.73015812765133
+    },
+    {
+      "client_id": "YB-0044",
+      "name": "Sample Client 44",
+      "risk_profile": "MODERATE",
+      "nav": 133055.24,
+      "cash": 6962.7,
+      "holdings": {
+        "EQUITY": 1112.92212,
+        "DEBT": 602.09981,
+        "GOLD": 162.663616
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074511874617,
+      "profile_hash": "8c57ace2ae04dd1f42b8df584bcb4f3ed8f9aee27e610195d929133125ffe4b1",
+      "initial_capital": 175000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968434285714284,
+      "annualized_volatility_pct": 8.01867825911665,
+      "sharpe_ratio": -1.6675288729037652,
+      "max_drawdown_pct": 27.177025269278836
+    },
+    {
+      "client_id": "YB-0045",
+      "name": "Sample Client 45",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 126649.5,
+      "cash": 7378.18,
+      "holdings": {
+        "EQUITY": 1607.999234,
+        "DEBT": 486.781242,
+        "GOLD": 0.0
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00094544942949,
+      "profile_hash": "d638eea8b732b13f457387cf2d96ef82c617d2cd2e1f74ba3e98bb1fda56a2bd",
+      "initial_capital": 200000.0,
+      "restricted_assets": [
+        "GOLD"
+      ],
+      "total_return_pct": -36.67525,
+      "annualized_volatility_pct": 12.54937554582162,
+      "sharpe_ratio": -1.7553539710653154,
+      "max_drawdown_pct": 39.83112211345737
+    },
+    {
+      "client_id": "YB-0046",
+      "name": "Sample Client 46",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 197301.3,
+      "cash": 10715.97,
+      "holdings": {
+        "EQUITY": 777.557979,
+        "DEBT": 1200.90129,
+        "GOLD": 332.963464
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344226979812,
+      "profile_hash": "bb59be13295ee3a8ae609d276e1dac9c47fb33afb0dbeadcb75a47710c5831a9",
+      "initial_capital": 225000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310533333333334,
+      "annualized_volatility_pct": 4.147817931077697,
+      "sharpe_ratio": -1.5624955097614266,
+      "max_drawdown_pct": 14.73014657751577
+    },
+    {
+      "client_id": "YB-0047",
+      "name": "Sample Client 47",
+      "risk_profile": "MODERATE",
+      "nav": 190078.84,
+      "cash": 9946.7,
+      "holdings": {
+        "EQUITY": 1589.888312,
+        "DEBT": 860.142353,
+        "GOLD": 232.37652
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074969703813,
+      "profile_hash": "20ca74522204027c098a268dc55a6bf9d020a252c3fc48bca66e7cf92d4bcfe2",
+      "initial_capital": 250000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968464,
+      "annualized_volatility_pct": 8.018678106375177,
+      "sharpe_ratio": -1.6675313430257517,
+      "max_drawdown_pct": 27.177056046533824
+    },
+    {
+      "client_id": "YB-0048",
+      "name": "Sample Client 48",
+      "risk_profile": "AGGRESSIVE",
+      "nav": 177892.74,
+      "cash": 9632.92,
+      "holdings": {
+        "EQUITY": 2258.723965,
+        "DEBT": 521.598929,
+        "GOLD": 139.908351
+      },
+      "equity_cap_pct": 85.0,
+      "equity_pct": 58.00396078462899,
+      "profile_hash": "0fd869a16eb11639cadefed5a38b2a5049288ce67eb19a76f658d1257607318e",
+      "initial_capital": 275000.0,
+      "restricted_assets": [],
+      "total_return_pct": -35.31173090909091,
+      "annualized_volatility_pct": 12.159110292458264,
+      "sharpe_ratio": -1.728375888716607,
+      "max_drawdown_pct": 39.086820199953195
+    },
+    {
+      "client_id": "YB-0049",
+      "name": "Sample Client 49",
+      "risk_profile": "CONSERVATIVE",
+      "nav": 263068.57,
+      "cash": 14287.99,
+      "holdings": {
+        "EQUITY": 1036.744681,
+        "DEBT": 1601.202759,
+        "GOLD": 443.951449
+      },
+      "equity_cap_pct": 30.0,
+      "equity_pct": 18.00344294766448,
+      "profile_hash": "07b579a9e71b785445f3690d38eb4d8a7be83b69f5d63a4359f37c6776ebca3d",
+      "initial_capital": 300000.0,
+      "restricted_assets": [],
+      "total_return_pct": -12.310476666666666,
+      "annualized_volatility_pct": 4.147816018741924,
+      "sharpe_ratio": -1.5624884613287804,
+      "max_drawdown_pct": 14.730103361815438
+    },
+    {
+      "client_id": "YB-0050",
+      "name": "Sample Client 50",
+      "risk_profile": "MODERATE",
+      "nav": 247102.38,
+      "cash": 12930.72,
+      "holdings": {
+        "EQUITY": 2066.853664,
+        "DEBT": 1118.184441,
+        "GOLD": 302.0893
+      },
+      "equity_cap_pct": 60.0,
+      "equity_pct": 38.21074591097795,
+      "profile_hash": "f5c66e6f23fc1e0b27e912f2b2b6cf583c375019e7d85ef577ffa5e37aaa9079",
+      "initial_capital": 325000.0,
+      "restricted_assets": [],
+      "total_return_pct": -23.968498461538463,
+      "annualized_volatility_pct": 8.018676163123347,
+      "sharpe_ratio": -1.6675345900964065,
+      "max_drawdown_pct": 27.177095344432185
+    }
+  ]
+}
