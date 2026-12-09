@@ -2,7 +2,7 @@
 
 ## Scope and baseline
 
-The supplied 21,851-byte ZIP was extracted and inspected file by file. It contains a CLI-first Python package with `models.py`, `agents.py`, `engine.py`, `cli.py`, `reporting.py`, one unittest module, a Dockerfile, a Compose file, a GitHub Actions workflow, README, SUBMISSION, and two short architecture/validation notes. It does not contain a web frontend, FastAPI service, SQLAlchemy persistence, API integration tests, or a browser dashboard. The earlier ZIP was not modified.
+The file contains a CLI-first Python package with `models.py`, `agents.py`, `engine.py`, `cli.py`, `reporting.py`, one unittest module, a Dockerfile, a Compose file, a GitHub Actions workflow, README, SUBMISSION, and two short architecture/validation notes. It does not contain a web frontend, FastAPI service, SQLAlchemy persistence, API integration tests, or a browser dashboard. The earlier ZIP was not modified.
 
 ## Findings
 
